@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/varaq.svg" alt="Varaq" width="80">
+<img src="varaq.svg" alt="Varaq" width="80">
 
 # ورق | Varaq
 
 مطالعهٔ PDF، یادداشت‌برداری و تشخیص متن اسکن‌ها روی کامپیوتر خودتان
 
-[![Download Varaq for Windows x64](assets/download.svg)](https://github.com/AmirMaha/Varaq-Updates/releases/latest/download/Varaq-Setup-x64.exe)
+[![Download Varaq for Windows x64](download.svg)](https://github.com/AmirMaha/Varaq-Updates/releases/latest/download/Varaq-Setup-x64.exe)
 
 [دانلود مستقیم نصاب ویندوز ۶۴ بیتی](https://github.com/AmirMaha/Varaq-Updates/releases/latest/download/Varaq-Setup-x64.exe) · [نسخه‌ها و تغییرات](https://github.com/AmirMaha/Varaq-Updates/releases) · [گزارش مشکل](https://github.com/AmirMaha/Varaq-Updates/issues)
 
@@ -32,7 +32,7 @@ Get-FileHash .\Varaq-Setup-x64.exe -Algorithm SHA256
 - تشخیص متن تصاویر و صفحات اسکن‌شده به‌صورت محلی؛ پیش از استفاده، متن تشخیص‌داده‌شده را بازبینی کنید.
 - یادداشت‌برداری و نگهداری بخش‌های منتخب برای مرور
 
-![نمونه‌ای از صفحهٔ آغازین ورق در نسخه‌های پیشین](assets/preview.png)
+![نمونه‌ای از صفحهٔ آغازین ورق در نسخه‌های پیشین](preview.png)
 
 *تصویر مربوط به نسخه‌ای پیشین است. ظاهر برنامه ممکن است متفاوت باشد.*
 
